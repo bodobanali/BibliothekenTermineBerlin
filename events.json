@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:04:16.132820+00:00",
+  "generatedAt": "2026-11-30T16:45:44.575090+00:00",
   "monthsCovered": [
     "2026-11"
   ],
@@ -25,17 +25,6 @@
   ],
   "events": [
     {
-      "title": "Der Märchenkoffer – Eine Reise durch immersive Märchenwelten",
-      "date": "2026-11-29",
-      "dateLabel": "29.11.2026",
-      "time": "15:00–16:30",
-      "library": "Stadtbibliothek Berlin-Mitte",
-      "location": "Schiller-Bibliothekin Mitte",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=295913&ls=0&c=327&date_start=29.11.2026",
-      "recurring": false
-    },
-    {
       "title": "Das »Digital-Zebra« - Die öffentliche Digital-Beratung",
       "date": "2026-11-30",
       "dateLabel": "30.11.2026",
@@ -43,7 +32,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Schiller-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=285670&ls=0&c=327&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=285670&ls=0&c=327&date_start=30.11.2026",
       "recurring": false
     },
     {
@@ -54,7 +43,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Bibliothek Tiergarten-Südin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=223074&ls=0&c=327&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=223074&ls=0&c=327&date_start=30.11.2026",
       "recurring": false
     },
     {
@@ -65,7 +54,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Schiller-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=285670&ls=0&c=327&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=285670&ls=0&c=327&date_start=30.11.2026",
       "recurring": false
     },
     {
@@ -76,7 +65,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Kurt-Tucholsky-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=233446&ls=0&c=327&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=233446&ls=0&c=327&date_start=30.11.2026",
       "recurring": false
     },
     {
@@ -87,7 +76,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Schiller-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=299063&ls=0&c=327&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=299063&ls=0&c=327&date_start=30.11.2026",
       "recurring": false
     },
     {
@@ -98,7 +87,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Schiller-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=289883&ls=0&c=327&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=289883&ls=0&c=327&date_start=30.11.2026",
       "recurring": false
     },
     {
@@ -109,7 +98,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Bruno-Lösche-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=233200&ls=0&c=327&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=233200&ls=0&c=327&date_start=30.11.2026",
       "recurring": false
     },
     {
@@ -120,7 +109,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Bibliothek am Luisenbadin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=273964&ls=0&c=327&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=273964&ls=0&c=327&date_start=30.11.2026",
       "recurring": false
     },
     {
@@ -131,62 +120,18 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Philipp-Schaeffer-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=250606&ls=0&c=327&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=250606&ls=0&c=327&date_start=30.11.2026",
       "recurring": false
     },
     {
-      "title": "Ausstellung „Wohnen in Berlin“",
-      "date": "2026-11-29",
-      "dateLabel": "29.11.2026",
-      "time": "",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Bibliothek am Wasserturmin Pankow",
+      "title": "Digitale Sprechstunde von Jung für Alt (Sonay e.V.)",
+      "date": "2026-11-30",
+      "dateLabel": "30.11.2026",
+      "time": "16:00–17:30",
+      "library": "Stadtbibliothek Berlin-Mitte",
+      "location": "Bibliothek am Luisenbadin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=299363&ls=0&c=409&date_start=29.11.2026",
-      "recurring": false
-    },
-    {
-      "title": "Nikolaustagskonzert mit Natalia Natalevych",
-      "date": "2026-11-29",
-      "dateLabel": "29.11.2026",
-      "time": "12:00",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Wolfdietrich-Schnurre-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=295973&ls=0&c=409&date_start=29.11.2026",
-      "recurring": false
-    },
-    {
-      "title": "Weihnachtsworkshop mit Meike Dölp",
-      "date": "2026-11-29",
-      "dateLabel": "29.11.2026",
-      "time": "14:00–15:30",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Wolfdietrich-Schnurre-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=297212&ls=0&c=409&date_start=29.11.2026",
-      "recurring": false
-    },
-    {
-      "title": "Falz-Fein und Askania-Nova: wie ein deutscher Name zum ukrainischen Symbol wurde",
-      "date": "2026-11-29",
-      "dateLabel": "29.11.2026",
-      "time": "14:00",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Wolfdietrich-Schnurre-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=297431&ls=0&c=409&date_start=29.11.2026",
-      "recurring": false
-    },
-    {
-      "title": "Weihnachtsbasteln mit Maike Dölp",
-      "date": "2026-11-29",
-      "dateLabel": "29.11.2026",
-      "time": "14:00",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Wolfdietrich-Schnurre-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=299045&ls=0&c=409&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=277720&ls=0&c=327&date_start=30.11.2026",
       "recurring": false
     },
     {
@@ -197,7 +142,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Bettina-von-Arnim-Bibliothekin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=298259&ls=0&c=409&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=298259&ls=0&c=409&date_start=30.11.2026",
       "recurring": false
     },
     {
@@ -208,7 +153,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Bibliothek am Wasserturmin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=299363&ls=0&c=409&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=299363&ls=0&c=409&date_start=30.11.2026",
       "recurring": false
     },
     {
@@ -219,7 +164,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Bibliothek am Wasserturmin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=296891&ls=0&c=409&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=296891&ls=0&c=409&date_start=30.11.2026",
       "recurring": false
     },
     {
@@ -230,7 +175,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Bibliothek am Wasserturmin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=279628&ls=0&c=409&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=279628&ls=0&c=409&date_start=30.11.2026",
       "recurring": true
     },
     {
@@ -241,7 +186,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Kurt-Tucholsky-Bibliothekin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=276361&ls=0&c=409&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=276361&ls=0&c=409&date_start=30.11.2026",
       "recurring": true
     },
     {
@@ -252,7 +197,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Bibliothek am Wasserturmin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=242077&ls=10&c=409&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=242077&ls=0&c=409&date_start=30.11.2026",
       "recurring": true
     },
     {
@@ -263,7 +208,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Kurt-Tucholsky-Bibliothekin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=295244&ls=10&c=409&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=295244&ls=0&c=409&date_start=30.11.2026",
       "recurring": false
     },
     {
@@ -274,7 +219,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Stadtteilbibliothek Buchin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=271021&ls=10&c=409&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=271021&ls=0&c=409&date_start=30.11.2026",
       "recurring": true
     },
     {
@@ -285,7 +230,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Stadtteilbibliothek Buchin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=275212&ls=10&c=409&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=275212&ls=0&c=409&date_start=30.11.2026",
       "recurring": true
     },
     {
@@ -296,173 +241,8 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Stadtteilbibliothek Karowin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=288521&ls=10&c=409&date_start=29.11.2026",
+      "link": "https://www.berlin.de/index.php?detail=288521&ls=0&c=409&date_start=30.11.2026",
       "recurring": true
-    },
-    {
-      "title": "LEGO® Build the Change: Gemeinsam Zukunft bauen!",
-      "date": "2026-11-30",
-      "dateLabel": "30.11.2026",
-      "time": "16:00–18:00",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Bibliothek am Wasserturmin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=290807&ls=10&c=409&date_start=29.11.2026",
-      "recurring": true
-    },
-    {
-      "title": "Coding & Co.",
-      "date": "2026-11-30",
-      "dateLabel": "30.11.2026",
-      "time": "16:00",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Wolfdietrich-Schnurre-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=270247&ls=10&c=409&date_start=29.11.2026",
-      "recurring": true
-    },
-    {
-      "title": "Alphabetisierungskurs",
-      "date": "2026-11-30",
-      "dateLabel": "30.11.2026",
-      "time": "16:30–18:00",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Stadtteilbibliothek Karowin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=298451&ls=10&c=409&date_start=29.11.2026",
-      "recurring": false
-    },
-    {
-      "title": "Bilderbuchkino",
-      "date": "2026-11-30",
-      "dateLabel": "30.11.2026",
-      "time": "16:30",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Bettina-von-Arnim-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=242011&ls=10&c=409&date_start=29.11.2026",
-      "recurring": true
-    },
-    {
-      "title": "Kamishibai Erzähltheater",
-      "date": "2026-11-30",
-      "dateLabel": "30.11.2026",
-      "time": "16:30",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Wolfdietrich-Schnurre-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=241924&ls=10&c=409&date_start=29.11.2026",
-      "recurring": true
-    },
-    {
-      "title": "Kammermusikworkshop für Streichinstrumente",
-      "date": "2026-11-29",
-      "dateLabel": "29.11.2026",
-      "time": "10:00–14:00",
-      "library": "Stadtbibliothek Charlottenburg-Wilmersdorf",
-      "location": "Musikschule City West, Platanenalleein Charlottenburg-Wilmersdorf",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=287005&ls=0&c=4&date_start=29.11.2026",
-      "recurring": false
-    },
-    {
-      "title": "Mauskonzert – Kinder spielen für Kinder",
-      "date": "2026-11-29",
-      "dateLabel": "29.11.2026",
-      "time": "11:00",
-      "library": "Stadtbibliothek Charlottenburg-Wilmersdorf",
-      "location": "Rathaus Schmargendorf Ursula-Mamlok-Saalin Charlottenburg-Wilmersdorf",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=287014&ls=0&c=4&date_start=29.11.2026",
-      "recurring": false
-    },
-    {
-      "title": "Lesezauber",
-      "date": "2026-11-29",
-      "dateLabel": "29.11.2026",
-      "time": "14:00",
-      "library": "Stadtbibliothek Charlottenburg-Wilmersdorf",
-      "location": "Dietrich-Bonhoeffer-Bibliothekin Charlottenburg-Wilmersdorf",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=298967&ls=0&c=4&date_start=29.11.2026",
-      "recurring": false
-    },
-    {
-      "title": "Gelli Plate Image Transfer",
-      "date": "2026-11-29",
-      "dateLabel": "29.11.2026",
-      "time": "14:00",
-      "library": "Stadtbibliothek Charlottenburg-Wilmersdorf",
-      "location": "Heinrich-Schulz- Bibliothekin Charlottenburg-Wilmersdorf",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=298991&ls=0&c=4&date_start=29.11.2026",
-      "recurring": false
-    },
-    {
-      "title": "SACRED SUMMITS – Sinfonisches Blasorchester Berlin „Wind-Or-Jester“",
-      "date": "2026-11-29",
-      "dateLabel": "29.11.2026",
-      "time": "16:00",
-      "library": "Stadtbibliothek Charlottenburg-Wilmersdorf",
-      "location": "Jesus-Christus-Kirche Dahlemin Charlottenburg-Wilmersdorf",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=287017&ls=0&c=4&date_start=29.11.2026",
-      "recurring": false
-    },
-    {
-      "title": "13. Schmargendorfer Kammerkonzert – \"Cascades Musicales \" – Ensemble für Alte Musik",
-      "date": "2026-11-29",
-      "dateLabel": "29.11.2026",
-      "time": "17:00",
-      "library": "Stadtbibliothek Charlottenburg-Wilmersdorf",
-      "location": "Rathaus Schmargendorf, Trausaalin Charlottenburg-Wilmersdorf",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=287020&ls=0&c=4&date_start=29.11.2026",
-      "recurring": false
-    },
-    {
-      "title": "Kooperation mit der UdK – Begegnungskonzert",
-      "date": "2026-11-29",
-      "dateLabel": "29.11.2026",
-      "time": "19:00",
-      "library": "Stadtbibliothek Charlottenburg-Wilmersdorf",
-      "location": "Joseph-Joachim-Konzertsaalin Charlottenburg-Wilmersdorf",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=296231&ls=0&c=4&date_start=29.11.2026",
-      "recurring": false
-    },
-    {
-      "title": "Deutsch für Eltern nichtdeutscher Muttersprache in den Schulen ihrer Kinder - Stufe A2 - Teil 2",
-      "date": "2026-11-30",
-      "dateLabel": "30.11.2026",
-      "time": "09:00–13:00",
-      "library": "Stadtbibliothek Charlottenburg-Wilmersdorf",
-      "location": "Eberhard-Alexander-Burgh-Bibliothekin Charlottenburg-Wilmersdorf",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=289625&ls=0&c=4&date_start=29.11.2026",
-      "recurring": false
-    },
-    {
-      "title": "Krabbelgruppe „Büchermäuse“",
-      "date": "2026-11-30",
-      "dateLabel": "30.11.2026",
-      "time": "12:00–14:00",
-      "library": "Stadtbibliothek Charlottenburg-Wilmersdorf",
-      "location": "Ingeborg-Bachmann-Bibliothek (Stadtteilbibliothek West)in Charlottenburg-Wilmersdorf",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=296585&ls=0&c=4&date_start=29.11.2026",
-      "recurring": false
-    },
-    {
-      "title": "Offener Strickclub",
-      "date": "2026-11-30",
-      "dateLabel": "30.11.2026",
-      "time": "16:00–17:00",
-      "library": "Stadtbibliothek Charlottenburg-Wilmersdorf",
-      "location": "Stadtteilbibliothek Halemwegin Charlottenburg-Wilmersdorf",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=297632&ls=0&c=4&date_start=29.11.2026",
-      "recurring": false
     }
   ]
 }
