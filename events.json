@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:07:49.497601+00:00",
+  "generatedAt": "2026-12-24T12:16:46.101953+00:00",
   "monthsCovered": [
     "2026-12"
   ],
@@ -25,116 +25,6 @@
   ],
   "events": [
     {
-      "title": "Schiller Adventskalender",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "10:00–19:30",
-      "library": "Stadtbibliothek Berlin-Mitte",
-      "location": "Schiller-Bibliothekin Mitte",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=298496&ls=0&c=327&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "Das »Digital-Zebra« - Die öffentliche Digital-Beratung",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "10:00–12:00",
-      "library": "Stadtbibliothek Berlin-Mitte",
-      "location": "Schiller-Bibliothekin Mitte",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=285670&ls=0&c=327&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "Das »Digital-Zebra« - Die öffentliche Digital-Beratung",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "12:00–16:00",
-      "library": "Stadtbibliothek Berlin-Mitte",
-      "location": "Kurt-Tucholsky-Bibliothekin Mitte",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=210829&ls=0&c=327&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "Sprachcafé der Volkshochschule Berlin Mitte in der Schiller-Bibliothek",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "13:00–15:00",
-      "library": "Stadtbibliothek Berlin-Mitte",
-      "location": "Schiller-Bibliothekin Mitte",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=251032&ls=0&c=327&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "Das »Digital-Zebra« - Die öffentliche Digital-Beratung",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "13:00–15:00",
-      "library": "Stadtbibliothek Berlin-Mitte",
-      "location": "Schiller-Bibliothekin Mitte",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=285670&ls=0&c=327&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "Berufliche Beratung für Jugendliche",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "15:00–18:30",
-      "library": "Stadtbibliothek Berlin-Mitte",
-      "location": "Schiller-Bibliothekin Mitte",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=289883&ls=0&c=327&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "Mal Mal Mit(twoch)",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "15:30–17:30",
-      "library": "Stadtbibliothek Berlin-Mitte",
-      "location": "Bibliothek am Luisenbadin Mitte",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=233290&ls=0&c=327&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "MitSpielen: Gaming Lounge in der Bibliothek am Luisenbad",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "15:30–18:30",
-      "library": "Stadtbibliothek Berlin-Mitte",
-      "location": "Bibliothek am Luisenbadin Mitte",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=273964&ls=0&c=327&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "Workshop: Sashiko und Boro",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "16:00–18:00",
-      "library": "Stadtbibliothek Berlin-Mitte",
-      "location": "Schiller-Bibliothekin Mitte",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=289799&ls=0&c=327&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "Digital-Sprechstunde in der Bruno-Lösche-Bibliothek",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "16:00–17:00",
-      "library": "Stadtbibliothek Berlin-Mitte",
-      "location": "Bruno-Lösche-Bibliothekin Mitte",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=236923&ls=0&c=327&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
       "title": "Das »Digital-Zebra« - Die öffentliche Digital-Beratung",
       "date": "2026-12-28",
       "dateLabel": "28.12.2026",
@@ -142,7 +32,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Schiller-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=285670&ls=10&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=285670&ls=0&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -153,7 +43,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Bibliothek Tiergarten-Südin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=223074&ls=10&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=223074&ls=0&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -164,7 +54,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Schiller-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=285670&ls=10&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=285670&ls=0&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -175,7 +65,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Kurt-Tucholsky-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=233446&ls=10&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=233446&ls=0&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -186,7 +76,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Schiller-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=289883&ls=10&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=289883&ls=0&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -197,7 +87,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Bruno-Lösche-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=233203&ls=10&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=233203&ls=0&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -208,7 +98,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Bibliothek am Luisenbadin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=273964&ls=10&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=273964&ls=0&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -219,7 +109,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Schiller-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=299177&ls=10&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=299177&ls=0&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -230,7 +120,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Bibliothek am Luisenbadin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=266308&ls=10&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=266308&ls=0&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -241,7 +131,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Philipp-Schaeffer-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=200762&ls=10&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=200762&ls=0&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -252,7 +142,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Kurt-Tucholsky-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=210829&ls=20&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=210829&ls=10&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -263,7 +153,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Schiller-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=285670&ls=20&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=285670&ls=10&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -274,7 +164,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Bibliothek am Luisenbadin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=273964&ls=20&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=273964&ls=10&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -285,7 +175,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Hansabibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=287119&ls=20&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=287119&ls=10&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -296,7 +186,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Schiller-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=299186&ls=20&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=299186&ls=10&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -307,7 +197,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Schiller-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=285670&ls=20&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=285670&ls=10&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -318,7 +208,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Kurt-Tucholsky-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=287125&ls=20&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=287125&ls=10&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -329,7 +219,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Bibliothek am Luisenbadin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=299207&ls=20&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=299207&ls=10&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -340,7 +230,7 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Hansabibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=274021&ls=20&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=274021&ls=10&c=327&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -351,96 +241,8 @@
       "library": "Stadtbibliothek Berlin-Mitte",
       "location": "Schiller-Bibliothekin Mitte",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=285670&ls=20&c=327&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=285670&ls=10&c=327&date_start=24.12.2026",
       "recurring": false
-    },
-    {
-      "title": "Krabbelgruppe",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "09:30–11:30",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Stadtteilbibliothek Karowin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=288794&ls=0&c=409&date_start=23.12.2026",
-      "recurring": true
-    },
-    {
-      "title": "Digital-Zebra: allgemeine Digital-Beratung",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "13:00–15:00",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Janusz- Korczak-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=241852&ls=0&c=409&date_start=23.12.2026",
-      "recurring": true
-    },
-    {
-      "title": "Digital-Zebra",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "15:30–18:30",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Bettina-von-Arnim-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=247570&ls=0&c=409&date_start=23.12.2026",
-      "recurring": true
-    },
-    {
-      "title": "MitMachMittwoch - Kinonachmittag",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "16:00",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Kurt-Tucholsky-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=297863&ls=0&c=409&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "Lego-Nachmittag",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "16:00",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Janusz- Korczak-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=299381&ls=0&c=409&date_start=23.12.2026",
-      "recurring": true
-    },
-    {
-      "title": "Digital-Zebra: allgemeine Digital-Beratung",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "16:00–18:00",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Janusz- Korczak-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=241852&ls=0&c=409&date_start=23.12.2026",
-      "recurring": true
-    },
-    {
-      "title": "Repair-Café",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "16:00",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Wolfdietrich-Schnurre-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=267133&ls=0&c=409&date_start=23.12.2026",
-      "recurring": true
-    },
-    {
-      "title": "Sprachcafé",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "16:30–18:00",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Heinrich-Böll-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=270439&ls=0&c=409&date_start=23.12.2026",
-      "recurring": true
     },
     {
       "title": "Book a librarian",
@@ -450,7 +252,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Bibliothek am Wasserturmin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=279628&ls=0&c=409&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=279628&ls=0&c=409&date_start=24.12.2026",
       "recurring": true
     },
     {
@@ -461,7 +263,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Bibliothek am Wasserturmin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=242077&ls=0&c=409&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=242077&ls=0&c=409&date_start=24.12.2026",
       "recurring": true
     },
     {
@@ -472,7 +274,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Kurt-Tucholsky-Bibliothekin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=276361&ls=10&c=409&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=276361&ls=0&c=409&date_start=24.12.2026",
       "recurring": true
     },
     {
@@ -483,7 +285,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Stadtteilbibliothek Buchin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=275212&ls=10&c=409&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=275212&ls=0&c=409&date_start=24.12.2026",
       "recurring": true
     },
     {
@@ -494,7 +296,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Heinrich-Böll-Bibliothekin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=294076&ls=10&c=409&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=294076&ls=0&c=409&date_start=24.12.2026",
       "recurring": true
     },
     {
@@ -505,7 +307,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Wolfdietrich-Schnurre-Bibliothekin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=241924&ls=10&c=409&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=241924&ls=0&c=409&date_start=24.12.2026",
       "recurring": true
     },
     {
@@ -516,7 +318,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Heinrich-Böll-Bibliothekin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=290330&ls=10&c=409&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=290330&ls=0&c=409&date_start=24.12.2026",
       "recurring": true
     },
     {
@@ -527,7 +329,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Bibliothek am Wasserturmin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=279628&ls=10&c=409&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=279628&ls=0&c=409&date_start=24.12.2026",
       "recurring": true
     },
     {
@@ -538,7 +340,7 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Heinrich-Böll-Bibliothekin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=241693&ls=10&c=409&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=241693&ls=0&c=409&date_start=24.12.2026",
       "recurring": true
     },
     {
@@ -549,41 +351,8 @@
       "library": "Stadtbibliothek Pankow",
       "location": "Janusz- Korczak-Bibliothekin Pankow",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=288917&ls=10&c=409&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=288917&ls=0&c=409&date_start=24.12.2026",
       "recurring": true
-    },
-    {
-      "title": "Dialog in Deutsch",
-      "date": "2026-12-29",
-      "dateLabel": "29.12.2026",
-      "time": "19:00",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Wolfdietrich-Schnurre-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=241957&ls=10&c=409&date_start=23.12.2026",
-      "recurring": true
-    },
-    {
-      "title": "Digital-Zebra: allgemeine Digital-Beratung",
-      "date": "2026-12-30",
-      "dateLabel": "30.12.2026",
-      "time": "13:00–15:00",
-      "library": "Stadtbibliothek Pankow",
-      "location": "Janusz- Korczak-Bibliothekin Pankow",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=241852&ls=10&c=409&date_start=23.12.2026",
-      "recurring": true
-    },
-    {
-      "title": "Offene Go-Gruppe",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "16:00–18:00",
-      "library": "Stadtbibliothek Reinickendorf",
-      "location": "Humboldt-Bibliothek Tegelin Reinickendorf",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=223170&ls=0&c=230&date_start=23.12.2026",
-      "recurring": false
     },
     {
       "title": "Offener Robotik-Nachmittag in der Humboldt-Bibliothek",
@@ -593,7 +362,7 @@
       "library": "Stadtbibliothek Reinickendorf",
       "location": "Humboldt-Bibliothek Tegelin Reinickendorf",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=189381&ls=0&c=230&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=189381&ls=0&c=230&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -604,7 +373,7 @@
       "library": "Stadtbibliothek Reinickendorf",
       "location": "Stadtteilbibliothek Reinickendorf- Westin Reinickendorf",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=223560&ls=0&c=230&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=223560&ls=0&c=230&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -615,7 +384,7 @@
       "library": "Stadtbibliothek Reinickendorf",
       "location": "Humboldt-Bibliothek Tegelin Reinickendorf",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=291146&ls=0&c=230&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=291146&ls=0&c=230&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -626,7 +395,7 @@
       "library": "Stadtbibliothek Reinickendorf",
       "location": "Humboldt-Bibliothek Tegelin Reinickendorf",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=299138&ls=0&c=230&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=299138&ls=0&c=230&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -637,7 +406,7 @@
       "library": "Stadtbibliothek Reinickendorf",
       "location": "Bibliothek im Märkischen Viertelin Reinickendorf",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=267763&ls=0&c=230&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=267763&ls=0&c=230&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -648,7 +417,7 @@
       "library": "Stadtbibliothek Reinickendorf",
       "location": "Humboldt-Bibliothek Tegelin Reinickendorf",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=267922&ls=0&c=230&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=267922&ls=0&c=230&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -659,18 +428,7 @@
       "library": "Stadtbibliothek Reinickendorf",
       "location": "Stadtteilbibliothek Reinickendorf- Westin Reinickendorf",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=289088&ls=0&c=230&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "Vorlesestunde in der Bibliothek im Märkischen Viertel",
-      "date": "2026-12-28",
-      "dateLabel": "28.12.2026",
-      "time": "16:30–17:30",
-      "library": "Stadtbibliothek Reinickendorf",
-      "location": "Bibliothek im Märkischen Viertelin Reinickendorf",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=145957&ls=0&c=230&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=289088&ls=0&c=230&date_start=24.12.2026",
       "recurring": false
     },
     {
@@ -681,117 +439,29 @@
       "library": "Stadtbibliothek Reinickendorf",
       "location": "Bibliothek am Schäferseein Reinickendorf",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=267751&ls=0&c=230&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=267751&ls=0&c=230&date_start=24.12.2026",
       "recurring": false
     },
     {
-      "title": "Ausstellung \"Mobile Kinder\" in der Bibliothek Schöneberg",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "10:00–19:00",
-      "library": "Stadtbibliothek Tempelhof-Schöneberg",
-      "location": "Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"in Tempelhof-Schöneberg",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=296810&ls=0&c=145&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "\"Ich höre zu\" - Kiezoase @Bibliothek Schöneberg",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "11:00–15:00",
-      "library": "Stadtbibliothek Tempelhof-Schöneberg",
-      "location": "Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"in Tempelhof-Schöneberg",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=296993&ls=0&c=145&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "\"Auf einen Tee mit Till\" - neuer Buchclub für Erwachsene in der Bibliothek Schöneberg",
-      "date": "2026-12-23",
-      "dateLabel": "23.12.2026",
-      "time": "15:00–16:00",
-      "library": "Stadtbibliothek Tempelhof-Schöneberg",
-      "location": "Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"in Tempelhof-Schöneberg",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=288527&ls=0&c=145&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "Ausstellung \"Mobile Kinder\" in der Bibliothek Schöneberg",
+      "title": "Vorlesestunde in der Bibliothek im Märkischen Viertel",
       "date": "2026-12-28",
       "dateLabel": "28.12.2026",
-      "time": "10:00–19:00",
-      "library": "Stadtbibliothek Tempelhof-Schöneberg",
-      "location": "Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"in Tempelhof-Schöneberg",
+      "time": "16:30–17:30",
+      "library": "Stadtbibliothek Reinickendorf",
+      "location": "Bibliothek im Märkischen Viertelin Reinickendorf",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=296810&ls=0&c=145&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=145957&ls=0&c=230&date_start=24.12.2026",
       "recurring": false
     },
     {
-      "title": "Beratung zur Deutschen Rentenversicherung in der Bibliothek Schöneberg",
-      "date": "2026-12-28",
-      "dateLabel": "28.12.2026",
-      "time": "15:00–18:00",
-      "library": "Stadtbibliothek Tempelhof-Schöneberg",
-      "location": "Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"in Tempelhof-Schöneberg",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=296822&ls=0&c=145&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "Beratung zur Deutschen Rentenversicherung in der Bibliothek Schöneberg",
-      "date": "2026-12-28",
-      "dateLabel": "28.12.2026",
-      "time": "15:00–18:00",
-      "library": "Stadtbibliothek Tempelhof-Schöneberg",
-      "location": "Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"in Tempelhof-Schöneberg",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=295907&ls=0&c=145&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "Ausstellung \"Mobile Kinder\" in der Bibliothek Schöneberg",
+      "title": "Gaming mit der Switch 2",
       "date": "2026-12-29",
       "dateLabel": "29.12.2026",
-      "time": "10:00–19:00",
-      "library": "Stadtbibliothek Tempelhof-Schöneberg",
-      "location": "Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"in Tempelhof-Schöneberg",
+      "time": "16:00–18:00",
+      "library": "Stadtbibliothek Reinickendorf",
+      "location": "Bibliothek im Märkischen Viertelin Reinickendorf",
       "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=296810&ls=0&c=145&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "\"Digital-Zebra on Tour\" in der Bibliothek Schöneberg",
-      "date": "2026-12-29",
-      "dateLabel": "29.12.2026",
-      "time": "10:00",
-      "library": "Stadtbibliothek Tempelhof-Schöneberg",
-      "location": "Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"in Tempelhof-Schöneberg",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=246451&ls=0&c=145&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "Bilderbuchkino in der Bibliothek Tempelhof",
-      "date": "2026-12-29",
-      "dateLabel": "29.12.2026",
-      "time": "16:30–17:00",
-      "library": "Stadtbibliothek Tempelhof-Schöneberg",
-      "location": "Bibliothek Tempelhof \"Eva-Maria-Buch-Haus\"in Tempelhof-Schöneberg",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=268717&ls=0&c=145&date_start=23.12.2026",
-      "recurring": false
-    },
-    {
-      "title": "Ausstellung \"Mobile Kinder\" in der Bibliothek Schöneberg",
-      "date": "2026-12-30",
-      "dateLabel": "30.12.2026",
-      "time": "10:00–19:00",
-      "library": "Stadtbibliothek Tempelhof-Schöneberg",
-      "location": "Bibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"in Tempelhof-Schöneberg",
-      "desc": "",
-      "link": "https://www.berlin.de/index.php?detail=296810&ls=0&c=145&date_start=23.12.2026",
+      "link": "https://www.berlin.de/index.php?detail=297092&ls=0&c=230&date_start=24.12.2026",
       "recurring": false
     }
   ]
